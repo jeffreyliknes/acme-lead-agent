@@ -7,3 +7,12 @@ venv/
 .vscode/
 
 data/
+.env
+.envrc
+data/**
+*.csv
+*.xlsx
+*.sqlite
+archive/**
+__pycache__/
+.DS_Store
